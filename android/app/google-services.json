@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "729534727408",
+    "project_id": "bdcarlsjr",
+    "storage_bucket": "bdcarlsjr.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:729534727408:android:dbb28b294d5c3374e1ee35",
+        "android_client_info": {
+          "package_name": "com.example.carlsjuniorbd"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7TFTd-7VWaCJdARdjN88k9yJsJGJTDXs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
